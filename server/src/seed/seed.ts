@@ -68,11 +68,12 @@ const seedProfile = async (): Promise<void> => {
         console.log("Skills updated");
 
         // 3. Projects: keep descriptions grounded in verified work.
+
         const projects = [
             {
                 title: "Job Tracker",
                 description:
-                    "A full-stack application for tracking job and internship applications, managing application status, and organizing the job search process. The project uses a React and Vite frontend with Tailwind CSS, React Router, and TanStack Query. Its backend uses Node.js, Express, and TypeScript with MongoDB and Mongoose. Authentication uses JWT and bcrypt.",
+                    "A full-stack job application management platform built to organize job and internship applications, track application statuses, and streamline the job search process. Features a React-based frontend with data fetching and routing, alongside a secure REST API with JWT authentication and MongoDB persistence.",
                 technologies: [
                     "React",
                     "Vite",
@@ -96,7 +97,7 @@ const seedProfile = async (): Promise<void> => {
             {
                 title: "Weather App",
                 description:
-                    "A responsive Progressive Web App for weather information, forecasts, air quality, weather alerts, and weather insights. Features include city search, current-location weather, hourly and five-day forecasts, interactive charts, favorites, recent searches, and PWA functionality.",
+                    "A responsive Progressive Web App delivering real-time weather information, air quality data, weather alerts, and forecasts. Includes city search, current-location weather, hourly and five-day forecasts, interactive charts, favorites, recent searches, and offline-ready PWA functionality.",
                 technologies: [
                     "React",
                     "JavaScript",
@@ -119,7 +120,7 @@ const seedProfile = async (): Promise<void> => {
             {
                 title: "Expense Tracker",
                 description:
-                    "A responsive personal finance application built with React, Vite, and Tailwind CSS. It provides transaction management, financial analytics, budget management, notifications, authentication, profile management, dark mode, and CSV/PDF exports. It uses LocalStorage for client-side data persistence and includes a public demo mode.",
+                    "A personal finance management application for tracking transactions, monitoring spending, managing budgets, and visualizing financial insights. Includes authentication, profile management, dark mode, notifications, interactive analytics, CSV/PDF exports, persistent local data, and a public demo mode.",
                 technologies: [
                     "React",
                     "Vite",
@@ -146,17 +147,17 @@ const seedProfile = async (): Promise<void> => {
             {
                 title: "Personal Portfolio",
                 description:
-                    "A responsive developer portfolio showcasing Prabhat Jaidiya's projects, technical skills, and frontend development journey. It uses a minimal dark design, reusable components, responsive layouts, animations, interactive elements, and project showcases.",
+                    "A personal developer portfolio showcasing projects, technical skills, and full-stack development experience. Features a modern dark editorial aesthetic, reusable React components, responsive layouts, interactive project showcases, and scroll-driven animations designed to create an immersive browsing experience.",
                 technologies: [
                     "React",
                     "JavaScript",
-                    "Tailwind CSS",
-                    "Motion",
                     "Vite",
+                    "Tailwind CSS",
+                    "GSAP",
+                    "ScrollTrigger",
+                    "@gsap/react",
+                    "Motion",
                     "React Icons",
-                    "Recharts",
-                    "Context API",
-                    "LocalStorage",
                     "Git",
                     "GitHub",
                     "Vercel",
@@ -169,12 +170,12 @@ const seedProfile = async (): Promise<void> => {
             },
             {
                 title: "ShopSphere",
-
                 description:
-                    "A full-stack e-commerce platform built with React, TypeScript, Tailwind CSS, Node.js, Express, MongoDB, and Mongoose. Features include product browsing, authentication, role-based access, cart and wishlist, checkout, order management, customer order pages, and Razorpay payment gateway integration. Day 19 of the 28-day roadmap is complete. Next: Day 20 — Admin Order Management.",
+                    "A deployed, full-stack e-commerce platform featuring product discovery, user authentication, role-based authorization, cart and wishlist management, address handling, checkout, customer order pages, and Razorpay payment integration. The application supports separate customer and admin experiences, with secure backend APIs and MongoDB persistence. Includes admin product and order management, inventory handling, search and filtering, security validation, testing, production deployment, and final QA. The complete 28-day roadmap is finished, and the live application has been released.",
                 technologies: [
                     "React",
                     "TypeScript",
+                    "Vite",
                     "Tailwind CSS",
                     "React Router",
                     "TanStack Query",
@@ -185,18 +186,22 @@ const seedProfile = async (): Promise<void> => {
                     "JWT",
                     "bcrypt",
                     "REST API",
+                    "Razorpay",
                 ],
                 githubUrl:
                     "https://github.com/prabhatjaidiya/shopsphere",
+                liveUrl:
+                    "https://shopsphere-coral-rho.vercel.app/",
                 featured: true,
             },
             {
                 title: "Prabhat AI",
                 description:
-                    "A deployed personal AI agent representing Prabhat Jaidiya, built with TypeScript, Node.js, MongoDB, and the Google Gemini API. Features include structured knowledge retrieval, embeddings, vector search, RAG, conversation memory, document processing, GitHub integration, learning progress retrieval, context-aware responses, security guardrails, agent testing, a professional chat interface, portfolio integration, GitHub live data, security improvements, and deployment. The frontend is deployed on Vercel and the backend on Render. All 28 days of the project roadmap are complete, including final QA and README documentation.",
+                    "A deployed personal AI agent designed to answer questions about Prabhat Jaidiya's background, skills, projects, and learning journey. Built with the Google Gemini API and a custom RAG pipeline, it combines embeddings, vector similarity search, structured knowledge retrieval, conversation memory, document processing, GitHub integration, and learning progress tracking. Includes context-aware responses, prompt-injection guardrails, input validation, bounded conversation history, a polished chat interface, live GitHub data, and production deployment.",
                 technologies: [
                     "TypeScript",
                     "Node.js",
+                    "Express",
                     "MongoDB",
                     "Mongoose",
                     "Google Gemini API",
@@ -214,7 +219,10 @@ const seedProfile = async (): Promise<void> => {
                     "Vercel",
                     "Render",
                 ],
-                githubUrl: "https://github.com/prabhatjaidiya/prabhat-ai",
+                githubUrl:
+                    "https://github.com/prabhatjaidiya/prabhat-ai",
+                liveUrl:
+                    "https://prabhat-ai.vercel.app",
                 featured: true,
             },
         ];
@@ -243,9 +251,9 @@ const seedProfile = async (): Promise<void> => {
             {
                 topic: "ShopSphere",
                 description:
-                    "A 28-day full-stack e-commerce project using React, TypeScript, Tailwind CSS, Node.js, Express, MongoDB, and Mongoose. Completed product listing and details, product APIs, authentication, role-based authorization, cart and wishlist functionality, frontend-backend integration, checkout, order management, customer order pages, Razorpay payment gateway integration, and admin product management. Day 19 is complete. Next: Day 20 — Admin Order Management.",
-                status: "In Progress",
-                progress: 67.86,
+                    "A completed 28-day full-stack e-commerce project using React, TypeScript, Tailwind CSS, Node.js, Express, MongoDB, and Mongoose. Completed product discovery, product APIs, authentication, role-based authorization, cart and wishlist functionality, frontend-backend integration, checkout, order management, customer order pages, Razorpay test payment integration, admin product and order management, inventory, search and filters, security and validation, testing, performance cleanup, deployment preparation, live frontend and backend deployment, portfolio presentation, and final QA/release. ShopSphere is deployed and the full 28-day roadmap is complete.",
+                status: "Completed",
+                progress: 100,
             },
             {
                 topic: "Prabhat AI",
