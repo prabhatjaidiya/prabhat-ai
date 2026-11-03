@@ -242,6 +242,55 @@ const seedProfile = async (): Promise<void> => {
         // 4. Learning roadmaps: synchronize confirmed progress.
         const learning = [
             {
+                topic: "System Design — Phase 1: Fundamentals",
+                description:
+                    "Days 1-21. Learn system design fundamentals, requirements gathering, client-server architecture, HTTP, DNS, TCP/IP, monolith vs microservices, REST APIs, authentication, SQL vs NoSQL, database schemas, indexing, and normalization.",
+                status: "In Progress",
+                progress: 0,
+            },
+            {
+                topic: "System Design — Phase 2: Core Building Blocks",
+                description:
+                    "Days 22-42. Learn load balancing, reverse proxies, horizontal and vertical scaling, caching, Redis, CDN, message queues, Kafka, RabbitMQ, API gateways, rate limiting, and background jobs.",
+                status: "Not Started",
+                progress: 0,
+            },
+            {
+                topic: "System Design — Phase 3: Distributed Systems",
+                description:
+                    "Days 43-63. Learn distributed systems, CAP theorem, consistency models, eventual consistency, database replication, sharding, partitioning, quorum reads and writes, distributed transactions, Saga pattern, idempotency, and retries.",
+                status: "Not Started",
+                progress: 0,
+            },
+            {
+                topic: "System Design — Phase 4: Advanced System Design",
+                description:
+                    "Days 64-84. Learn WebSockets, Server-Sent Events, long polling, event-driven architecture, CQRS, event sourcing, distributed locks, fault tolerance, circuit breakers, bulkheads, observability, logging, metrics, and tracing.",
+                status: "Not Started",
+                progress: 0,
+            },
+            {
+                topic: "System Design — Phase 5: Real-World Designs & Interviews",
+                description:
+                    "Days 85-112. Design URL Shortener, Pastebin, File Storage, Chat Application, Notification System, E-commerce, Payment System, Ride-Hailing System, Video Platform, Social Media Feed, and Real-Time Collaboration Platform. Practice requirements, traffic estimation, APIs, database schemas, HLD, LLD, bottlenecks, scalability, reliability, and interview trade-offs.",
+                status: "Not Started",
+                progress: 0,
+            },
+            {
+                topic: "Real-Time Collaboration Platform",
+                description:
+                    "Build a full-stack real-time collaboration platform. Learn and implement shared workspaces, user authentication, real-time updates, collaborative editing, task management, WebSockets, database persistence, and scalable architecture. Follow the dedicated 28-day project roadmap with 4 hours of work per day.",
+                status: "Not Started",
+                progress: 0,
+            },
+            {
+                topic: "Chatting Application",
+                description:
+                    "Build a full-stack real-time chatting application. Learn and implement user authentication, one-to-one messaging, group chats, WebSockets, message persistence, online/offline presence, typing indicators, message delivery status, notifications, and scalable chat architecture.",
+                status: "Not Started",
+                progress: 0,
+            },
+            {
                 topic: "Node.js → MERN Roadmap",
                 description:
                     "Completed the full 42-day Node.js → MERN roadmap. Covered Node.js fundamentals, Express.js, REST APIs, MongoDB, Mongoose, authentication, authorization, backend security, production architecture, and React-to-Node.js integration. All 42 days are complete.",
