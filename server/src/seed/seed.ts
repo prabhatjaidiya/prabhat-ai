@@ -246,7 +246,7 @@ const seedProfile = async (): Promise<void> => {
                 description:
                     "Days 1-21. Learn system design fundamentals, requirements gathering, client-server architecture, HTTP, DNS, TCP/IP, monolith vs microservices, REST APIs, authentication, SQL vs NoSQL, database schemas, indexing, and normalization.",
                 status: "In Progress",
-                progress: 0,
+                progress: 5,
             },
             {
                 topic: "System Design — Phase 2: Core Building Blocks",
